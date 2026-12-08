@@ -31,3 +31,45 @@ function bind(sample){document.querySelectorAll("[data-key]").forEach(b=>b.addEv
 function resetViewerState(){state.scale=1;state.x=0;state.y=0;state.pointers=new Map();state.pinch=null;state.dragPointer=null}
 if(localStorage.getItem(accessKey)==="yes")render();else gate();
 
+function enhanceViewer(viewer){
+  if(!viewer||viewer.dataset.enhanced==="yes")return;
+  viewer.dataset.enhanced="yes";
+  const canvas=viewer.querySelector("#canvas"),img=viewer.querySelector("#art"),full=viewer.querySelector("#full");
+  if(!canvas||!img)return;
+  const exit=document.createElement("button");
+  exit.type="button";
+  exit.id="exit-full";
+  exit.className="exit-full";
+  exit.textContent="退出全屏";
+  exit.setAttribute("aria-label","退出全屏");
+  exit.hidden=true;
+  viewer.appendChild(exit);
+  const fitImage=()=>{
+    const naturalWidth=img.naturalWidth||Number(samples[state.index].width)||1;
+    const naturalHeight=img.naturalHeight||Number(samples[state.index].height)||1;
+    const rect=canvas.getBoundingClientRect();
+    const maxWidth=Math.max(10,rect.width-24),maxHeight=Math.max(10,rect.height-24);
+    const ratio=Math.min(maxWidth/naturalWidth,maxHeight/naturalHeight);
+    img.style.width=`${Math.max(1,naturalWidth*ratio)}px`;
+    img.style.height=`${Math.max(1,naturalHeight*ratio)}px`;
+    img.style.maxWidth="none";
+    img.style.maxHeight="none";
+  };
+  img.addEventListener("load",fitImage,{passive:true});
+  if(img.complete)fitImage();
+  if(window.ResizeObserver){const observer=new ResizeObserver(fitImage);observer.observe(canvas)}
+  const isFullscreen=()=>document.fullscreenElement===viewer||document.webkitFullscreenElement===viewer;
+  const syncFullscreen=()=>{const active=isFullscreen();exit.hidden=!active;viewer.classList.toggle("is-fullscreen",active);fitImage()};
+  const enterFullscreen=()=>{const request=viewer.requestFullscreen||viewer.webkitRequestFullscreen;if(request)Promise.resolve(request.call(viewer)).catch(()=>{})};
+  const leaveFullscreen=()=>{const leave=document.exitFullscreen||document.webkitExitFullscreen;if(leave)Promise.resolve(leave.call(document)).catch(()=>{})};
+  if(full)full.onclick=enterFullscreen;
+  exit.onclick=leaveFullscreen;
+  document.onfullscreenchange=syncFullscreen;
+  document.onwebkitfullscreenchange=syncFullscreen;
+  syncFullscreen();
+}
+
+const viewerObserver=new MutationObserver(()=>enhanceViewer(document.querySelector("#viewer")));
+viewerObserver.observe(app,{childList:true,subtree:true});
+enhanceViewer(document.querySelector("#viewer"));
+
