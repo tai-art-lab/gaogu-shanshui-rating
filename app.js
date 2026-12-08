@@ -21,6 +21,7 @@ const required=[...scores.map(x=>x[0]),"dominantType","confidence",...choices.sl
 const state={index:0,ratings:JSON.parse(localStorage.getItem(ratingsKey)||"{}"),scale:1,x:0,y:0,pointers:new Map(),pinch:null,dragPointer:null};
 const app=document.querySelector("#app");
 const done=r=>r&&required.every(k=>r[k]!==undefined&&r[k]!=="");
+let floatingCleanup=null;
 const cloud=window.GAOGU_CLOUD||{};
 const cloudRest=cloud.url&&cloud.key&&!cloud.key.startsWith("请在")?`${cloud.url.replace(/\/$/,"")}/rest/v1/sample_ratings`:null;
 let syncStatus=cloudRest?"等待云端同步":"仅本设备保存";
@@ -44,6 +45,43 @@ function enhanceViewer(viewer){
   const sample=samples[state.index];
   const canvas=viewer.querySelector("#canvas"),img=viewer.querySelector("#art"),full=viewer.querySelector("#full");
   if(!canvas||!img)return;
+  const panel=viewer.closest(".image-panel");
+  let spacer=null;
+  let floatTrigger=0;
+  if(panel){
+    floatingCleanup?.();
+    spacer=document.createElement("div");
+    spacer.className="image-panel-spacer";
+    spacer.setAttribute("aria-hidden","true");
+    panel.parentElement?.insertBefore(spacer,panel);
+    const syncFloating=()=>{
+      const narrow=window.matchMedia("(max-width:1120px)").matches;
+      const shouldFloat=narrow&&window.scrollY>floatTrigger;
+      if(shouldFloat&&!panel.classList.contains("is-floating")){
+        spacer.style.height=`${panel.offsetHeight}px`;
+        spacer.classList.add("is-active");
+        panel.classList.add("is-floating");
+      }else if(!shouldFloat&&panel.classList.contains("is-floating")){
+        panel.classList.remove("is-floating");
+        spacer.classList.remove("is-active");
+      }
+      if(!narrow){panel.classList.remove("is-floating");spacer.classList.remove("is-active")}
+    };
+    const measureFloating=()=>{
+      const wasFloating=panel.classList.contains("is-floating");
+      if(wasFloating){panel.classList.remove("is-floating");spacer.classList.remove("is-active")}
+      floatTrigger=panel.getBoundingClientRect().top+window.scrollY-8;
+      spacer.style.height=`${panel.offsetHeight}px`;
+      if(wasFloating)syncFloating();
+    };
+    requestAnimationFrame(measureFloating);
+    window.addEventListener("scroll",syncFloating,{passive:true});
+    window.addEventListener("resize",measureFloating,{passive:true});
+    floatingCleanup=()=>{
+      window.removeEventListener("scroll",syncFloating);
+      window.removeEventListener("resize",measureFloating);
+    };
+  }
   const exit=document.createElement("button");
   exit.type="button";
   exit.id="exit-full";
