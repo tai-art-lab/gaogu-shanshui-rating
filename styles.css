@@ -5,3 +5,9 @@
 @media(max-width:1120px){.workspace{grid-template-columns:188px minmax(0,1fr)}.columns{grid-template-columns:1fr}.image-panel{position:static}.viewer{height:68vh}}
 @media(max-width:760px){.topbar{position:relative;flex-wrap:wrap;padding:13px 15px}.brand h1{font-size:17px}.eyebrow{font-size:9px}.brand .seal{width:37px;height:37px}.actions{display:grid;grid-template-columns:auto minmax(0,1fr);width:100%;max-width:calc(100vw - 30px)}.save-pill{justify-content:center;min-width:0;height:30px}.scope{margin:0;padding:11px 15px;border-left:0;border-bottom:1px solid var(--line);font-size:12px}.workspace{display:block;margin:0;padding:14px 10px 34px}.sidebar{position:fixed;top:0;left:0;z-index:70;width:280px;height:100vh;transform:translateX(-104%);transition:transform .2s;background:#f8f5ed}.sidebar.open{transform:translateX(0)}.nav-button{display:inline-flex}.sample-head h2{font-size:26px}.columns{display:block}.viewer{height:59vh;min-height:390px}.form{margin-top:12px}.card{padding:17px 14px}.score-row>div:first-child{display:block}.score-row small{display:block;margin-top:3px;text-align:left}.choice-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.compact{grid-template-columns:repeat(5,1fr)}.bottom{position:sticky;bottom:0;z-index:25;grid-template-columns:1fr 1fr;margin:12px -10px -34px;padding:8px 10px env(safe-area-inset-bottom);box-shadow:0 -10px 25px rgba(55,44,29,.08)}.bottom>div{display:none}}
 
+/* Image viewer interaction: the canvas stays still until a deliberate drag starts. */
+.canvas{cursor:default}
+.canvas.is-dragging{cursor:grabbing}
+.canvas img{will-change:transform}
+.viewer.portrait .canvas img{max-width:88%;max-height:88%}
+
