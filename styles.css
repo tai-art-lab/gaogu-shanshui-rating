@@ -13,4 +13,9 @@
 .viewer:fullscreen,.viewer:-webkit-full-screen{width:100vw;height:100vh;min-height:100vh;border:0}
 .exit-full{position:absolute;top:13px;left:13px;z-index:4;display:grid;place-items:center;min-width:82px;height:38px;padding:0 10px;border:1px solid rgba(255,255,255,.22);color:#f6f1e7;background:rgba(24,23,21,.82);font-size:12px;cursor:pointer}
 .exit-full[hidden]{display:none}
+@media(min-width:1121px){
+  body{overflow-x:clip}
+  .columns{align-items:start}
+  .image-panel{position:-webkit-sticky;position:sticky;top:109px;align-self:start;height:fit-content;z-index:2}
+}
 
