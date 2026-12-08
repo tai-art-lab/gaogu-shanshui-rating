@@ -10,4 +10,7 @@
 .canvas.is-dragging{cursor:grabbing}
 .canvas img{will-change:transform}
 .viewer.portrait .canvas img{max-width:88%;max-height:88%}
+.viewer:fullscreen,.viewer:-webkit-full-screen{width:100vw;height:100vh;min-height:100vh;border:0}
+.exit-full{position:absolute;top:13px;left:13px;z-index:4;display:grid;place-items:center;min-width:82px;height:38px;padding:0 10px;border:1px solid rgba(255,255,255,.22);color:#f6f1e7;background:rgba(24,23,21,.82);font-size:12px;cursor:pointer}
+.exit-full[hidden]{display:none}
 
