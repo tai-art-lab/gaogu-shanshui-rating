@@ -22,9 +22,24 @@
 .canvas{position:relative;display:block}
 .canvas img{position:absolute;left:50%;top:50%;margin:0}
 
-/* 竖屏评分时保留顶部悬浮画面，便于边看图边向下填写。 */
+/* 竖屏滚过画面后再悬浮，初始状态保留编号与画面信息。 */
 @media (max-width:1120px){
   .image-panel{
+    position:relative !important;
+    z-index:2;
+    margin:0 -10px 12px;
+    padding:8px 10px 10px;
+    background:transparent;
+    border-bottom:0;
+    box-shadow:none;
+    backdrop-filter:none;
+  }
+  .image-panel .viewer{
+    height:min(36vh,360px);
+    min-height:220px;
+  }
+  .image-panel .meta{display:none}
+  .image-panel.is-floating{
     position:fixed !important;
     top:0;
     left:0;
@@ -32,17 +47,12 @@
     width:100vw;
     z-index:30;
     margin:0;
-    padding:8px 10px 10px;
     background:rgba(244,240,231,.94);
     border-bottom:1px solid var(--line);
     box-shadow:0 8px 18px rgba(55,44,29,.1);
     backdrop-filter:blur(12px);
   }
-  .image-panel .viewer{
-    height:min(36vh,360px);
-    min-height:220px;
-  }
-  .image-panel .meta{display:none}
-  .columns{padding-top:clamp(238px,calc(36vh + 28px),388px)}
+  .image-panel-spacer{display:none;height:0}
+  .image-panel-spacer.is-active{display:block}
 }
 
