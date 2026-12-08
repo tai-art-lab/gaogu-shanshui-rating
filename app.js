@@ -46,8 +46,11 @@ function enhanceViewer(viewer){
   exit.hidden=true;
   viewer.appendChild(exit);
   let currentSource=img.getAttribute("src")||sample.preview;
+  let fitWidth=0,fitHeight=0;
   const applyTransform=()=>{
-    img.style.transform=`translate3d(${state.x}px,${state.y}px,0) scale(${state.scale})`;
+    img.style.width=`${Math.max(1,fitWidth*state.scale)}px`;
+    img.style.height=`${Math.max(1,fitHeight*state.scale)}px`;
+    img.style.transform=`translate(-50%,-50%) translate3d(${state.x}px,${state.y}px,0)`;
     const label=viewer.querySelector("#zoom");
     if(label)label.textContent=Math.round(state.scale*100)+"%";
   };
@@ -57,8 +60,8 @@ function enhanceViewer(viewer){
     const rect=canvas.getBoundingClientRect();
     const maxWidth=Math.max(20,rect.width-24),maxHeight=Math.max(20,rect.height-24);
     const ratio=Math.min(maxWidth/naturalWidth,maxHeight/naturalHeight);
-    img.style.width=`${Math.max(1,naturalWidth*ratio)}px`;
-    img.style.height=`${Math.max(1,naturalHeight*ratio)}px`;
+    fitWidth=Math.max(1,naturalWidth*ratio);
+    fitHeight=Math.max(1,naturalHeight*ratio);
     img.style.maxWidth="none";
     img.style.maxHeight="none";
     img.style.objectFit="contain";
