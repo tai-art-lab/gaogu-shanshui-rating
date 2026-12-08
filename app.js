@@ -34,6 +34,7 @@ if(localStorage.getItem(accessKey)==="yes")render();else gate();
 function enhanceViewer(viewer){
   if(!viewer||viewer.dataset.enhanced==="yes")return;
   viewer.dataset.enhanced="yes";
+  const sample=samples[state.index];
   const canvas=viewer.querySelector("#canvas"),img=viewer.querySelector("#art"),full=viewer.querySelector("#full");
   if(!canvas||!img)return;
   const exit=document.createElement("button");
@@ -44,20 +45,78 @@ function enhanceViewer(viewer){
   exit.setAttribute("aria-label","退出全屏");
   exit.hidden=true;
   viewer.appendChild(exit);
+  let currentSource=img.getAttribute("src")||sample.preview;
+  const applyTransform=()=>{
+    img.style.transform=`translate3d(${state.x}px,${state.y}px,0) scale(${state.scale})`;
+    const label=viewer.querySelector("#zoom");
+    if(label)label.textContent=Math.round(state.scale*100)+"%";
+  };
   const fitImage=()=>{
-    const naturalWidth=img.naturalWidth||Number(samples[state.index].width)||1;
-    const naturalHeight=img.naturalHeight||Number(samples[state.index].height)||1;
+    const naturalWidth=img.naturalWidth||Number(sample.width)||1;
+    const naturalHeight=img.naturalHeight||Number(sample.height)||1;
     const rect=canvas.getBoundingClientRect();
-    const maxWidth=Math.max(10,rect.width-24),maxHeight=Math.max(10,rect.height-24);
+    const maxWidth=Math.max(20,rect.width-24),maxHeight=Math.max(20,rect.height-24);
     const ratio=Math.min(maxWidth/naturalWidth,maxHeight/naturalHeight);
     img.style.width=`${Math.max(1,naturalWidth*ratio)}px`;
     img.style.height=`${Math.max(1,naturalHeight*ratio)}px`;
     img.style.maxWidth="none";
     img.style.maxHeight="none";
+    img.style.objectFit="contain";
+    img.style.transformOrigin="center center";
+    applyTransform();
+  };
+  const setZoom=n=>{
+    state.scale=Math.max(1,Math.min(8,n));
+    const nextSource=state.scale>1.05?sample.image:sample.preview;
+    if(nextSource!==currentSource){
+      currentSource=nextSource;
+      img.addEventListener("load",fitImage,{once:true,passive:true});
+      img.src=nextSource;
+    }
+    fitImage();
+    applyTransform();
   };
   img.addEventListener("load",fitImage,{passive:true});
   if(img.complete)fitImage();
   if(window.ResizeObserver){const observer=new ResizeObserver(fitImage);observer.observe(canvas)}
+  const minus=viewer.querySelector("#minus"),plus=viewer.querySelector("#plus"),reset=viewer.querySelector("#reset");
+  if(minus)minus.onclick=()=>setZoom(state.scale/1.25);
+  if(plus)plus.onclick=()=>setZoom(state.scale*1.25);
+  if(reset)reset.onclick=()=>{state.x=0;state.y=0;setZoom(1)};
+  canvas.onwheel=e=>{e.preventDefault();setZoom(state.scale*(e.deltaY>0?.88:1.14))};
+  const activePointers=new Map();
+  let drag=null,pinch=null;
+  const distance=()=>{const pts=[...activePointers.values()];return pts.length<2?0:Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y)};
+  canvas.onpointerdown=e=>{
+    if(e.pointerType==="mouse"&&e.button!==0)return;
+    e.preventDefault();
+    activePointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    canvas.setPointerCapture?.(e.pointerId);
+    if(activePointers.size===2){pinch={distance:distance(),scale:state.scale};drag=null}
+    else drag={id:e.pointerId,x:e.clientX,y:e.clientY};
+    canvas.classList.add("is-dragging");
+  };
+  canvas.onpointermove=e=>{
+    if(!activePointers.has(e.pointerId))return;
+    activePointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(activePointers.size>=2&&pinch){const d=distance();if(d>0)setZoom(pinch.scale*d/pinch.distance);return}
+    if(!drag||drag.id!==e.pointerId||state.scale<=1)return;
+    state.x+=e.clientX-drag.x;
+    state.y+=e.clientY-drag.y;
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY};
+    applyTransform();
+  };
+  const endPointer=e=>{
+    activePointers.delete(e.pointerId);
+    canvas.releasePointerCapture?.(e.pointerId);
+    if(activePointers.size<2)pinch=null;
+    if(activePointers.size===1){const [id,p]=activePointers.entries().next().value;drag={id,x:p.x,y:p.y}}
+    else drag=null;
+    if(activePointers.size===0)canvas.classList.remove("is-dragging");
+  };
+  canvas.onpointerup=endPointer;
+  canvas.onpointercancel=endPointer;
+  canvas.oncontextmenu=e=>e.preventDefault();
   const isFullscreen=()=>document.fullscreenElement===viewer||document.webkitFullscreenElement===viewer;
   const syncFullscreen=()=>{const active=isFullscreen();exit.hidden=!active;viewer.classList.toggle("is-fullscreen",active);fitImage()};
   const enterFullscreen=()=>{const request=viewer.requestFullscreen||viewer.webkitRequestFullscreen;if(request)Promise.resolve(request.call(viewer)).catch(()=>{})};
