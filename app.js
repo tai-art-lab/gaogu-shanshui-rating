@@ -70,7 +70,7 @@ function enhanceViewer(viewer){
     const measureFloating=()=>{
       const wasFloating=panel.classList.contains("is-floating");
       if(wasFloating){panel.classList.remove("is-floating");spacer.classList.remove("is-active")}
-      floatTrigger=panel.getBoundingClientRect().top+window.scrollY-8;
+      floatTrigger=panel.getBoundingClientRect().bottom+window.scrollY-8;
       spacer.style.height=`${panel.offsetHeight}px`;
       if(wasFloating)syncFloating();
     };
