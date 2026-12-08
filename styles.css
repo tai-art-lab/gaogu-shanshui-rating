@@ -23,13 +23,15 @@
 .canvas img{position:absolute;left:50%;top:50%;margin:0}
 
 /* 竖屏评分时保留顶部悬浮画面，便于边看图边向下填写。 */
-@media (orientation:portrait) and (max-width:1120px){
+@media (max-width:1120px){
   .image-panel{
-    position:-webkit-sticky;
-    position:sticky;
+    position:fixed !important;
     top:0;
+    left:0;
+    right:0;
+    width:100vw;
     z-index:30;
-    margin:0 -10px 12px;
+    margin:0;
     padding:8px 10px 10px;
     background:rgba(244,240,231,.94);
     border-bottom:1px solid var(--line);
@@ -41,5 +43,6 @@
     min-height:220px;
   }
   .image-panel .meta{display:none}
+  .columns{padding-top:clamp(238px,calc(36vh + 28px),388px)}
 }
 
