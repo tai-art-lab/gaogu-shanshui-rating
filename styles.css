@@ -17,5 +17,6 @@
   body{overflow-x:clip}
   .columns{align-items:start}
   .image-panel{position:-webkit-sticky;position:sticky;top:109px;align-self:start;height:fit-content;z-index:2}
+  .image-panel .viewer{margin-inline:auto}
 }
 
