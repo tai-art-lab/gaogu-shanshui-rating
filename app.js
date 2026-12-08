@@ -52,7 +52,11 @@ function enhanceViewer(viewer){
   exit.setAttribute("aria-label","退出全屏");
   exit.hidden=true;
   viewer.appendChild(exit);
-  let currentSource=img.getAttribute("src")||sample.preview;
+  const previewUrl=new URL(sample.preview,document.baseURI).href;
+  const detailUrl=new URL(sample.image||sample.preview,document.baseURI).href;
+  let currentSource=previewUrl;
+  let detailState="idle";
+  if(img.src!==previewUrl)img.src=previewUrl;
   let fitWidth=0,fitHeight=0;
   const applyTransform=()=>{
     img.style.width=`${Math.max(1,fitWidth*state.scale)}px`;
@@ -75,14 +79,32 @@ function enhanceViewer(viewer){
     img.style.transformOrigin="center center";
     applyTransform();
   };
+  const preloadDetail=()=>{
+    if(detailState!=="idle"||detailUrl===previewUrl)return;
+    detailState="loading";
+    const probe=new Image();
+    probe.onload=()=>{
+      detailState="ready";
+      if(state.scale>1.05&&currentSource!==detailUrl){
+        currentSource=detailUrl;
+        img.src=detailUrl;
+      }
+    };
+    probe.onerror=()=>{detailState="failed"};
+    probe.src=detailUrl;
+  };
+  img.addEventListener("error",()=>{
+    if(currentSource===detailUrl){
+      detailState="failed";
+      currentSource=previewUrl;
+      img.src=previewUrl;
+      fitImage();
+    }
+  });
   const setZoom=n=>{
     state.scale=Math.max(1,Math.min(8,n));
-    const nextSource=state.scale>1.05?sample.image:sample.preview;
-    if(nextSource!==currentSource){
-      currentSource=nextSource;
-      img.addEventListener("load",fitImage,{once:true,passive:true});
-      img.src=nextSource;
-    }
+    if(state.scale>1.05)preloadDetail();
+    else if(currentSource!==previewUrl){currentSource=previewUrl;img.src=previewUrl}
     fitImage();
     applyTransform();
   };
