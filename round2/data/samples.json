@@ -1,0 +1,2666 @@
+[
+  {
+    "id": "R2-001",
+    "blindCode": "R2-001",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-001_p001_preview.jpg",
+        "image": "images/R2-001_p001_detail.jpg",
+        "width": 3193,
+        "height": 1068,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-002",
+    "blindCode": "R2-002",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-002_p001_preview.jpg",
+        "image": "images/R2-002_p001_detail.jpg",
+        "width": 827,
+        "height": 4016,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-003",
+    "blindCode": "R2-003",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-003_p001_preview.jpg",
+        "image": "images/R2-003_p001_detail.jpg",
+        "width": 6371,
+        "height": 891,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-004",
+    "blindCode": "R2-004",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-004_p001_preview.jpg",
+        "image": "images/R2-004_p001_detail.jpg",
+        "width": 1738,
+        "height": 3832,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-005",
+    "blindCode": "R2-005",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-005_p001_preview.jpg",
+        "image": "images/R2-005_p001_detail.jpg",
+        "width": 2383,
+        "height": 6656,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-006",
+    "blindCode": "R2-006",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-006_p001_preview.jpg",
+        "image": "images/R2-006_p001_detail.jpg",
+        "width": 1447,
+        "height": 4274,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-007",
+    "blindCode": "R2-007",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-007_p001_preview.jpg",
+        "image": "images/R2-007_p001_detail.jpg",
+        "width": 1423,
+        "height": 4768,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-008",
+    "blindCode": "R2-008",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-008_p001_preview.jpg",
+        "image": "images/R2-008_p001_detail.jpg",
+        "width": 2375,
+        "height": 1180,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-009",
+    "blindCode": "R2-009",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-009_p001_preview.jpg",
+        "image": "images/R2-009_p001_detail.jpg",
+        "width": 2981,
+        "height": 7794,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-010",
+    "blindCode": "R2-010",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-010_p001_preview.jpg",
+        "image": "images/R2-010_p001_detail.jpg",
+        "width": 2717,
+        "height": 6548,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-011",
+    "blindCode": "R2-011",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-011_p001_preview.jpg",
+        "image": "images/R2-011_p001_detail.jpg",
+        "width": 1770,
+        "height": 3495,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-012",
+    "blindCode": "R2-012",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-012_p001_preview.jpg",
+        "image": "images/R2-012_p001_detail.jpg",
+        "width": 2595,
+        "height": 6127,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-013",
+    "blindCode": "R2-013",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-013_p001_preview.jpg",
+        "image": "images/R2-013_p001_detail.jpg",
+        "width": 2780,
+        "height": 4980,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-014",
+    "blindCode": "R2-014",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-014_p001_preview.jpg",
+        "image": "images/R2-014_p001_detail.jpg",
+        "width": 3326,
+        "height": 690,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-015",
+    "blindCode": "R2-015",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-015_p001_preview.jpg",
+        "image": "images/R2-015_p001_detail.jpg",
+        "width": 3900,
+        "height": 1017,
+        "segments": [],
+        "qualityNote": "来源图像的颜色配置与像素模式不匹配；设色判断请注明图像条件。"
+      }
+    ]
+  },
+  {
+    "id": "R2-016",
+    "blindCode": "R2-016",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-016_p001_preview.jpg",
+        "image": "images/R2-016_p001_detail.jpg",
+        "width": 3937,
+        "height": 13931,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-017",
+    "blindCode": "R2-017",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-017_p001_preview.jpg",
+        "image": "images/R2-017_p001_detail.jpg",
+        "width": 1637,
+        "height": 4115,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-018",
+    "blindCode": "R2-018",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-018_p001_preview.jpg",
+        "image": "images/R2-018_p001_detail.jpg",
+        "width": 4675,
+        "height": 2224,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-019",
+    "blindCode": "R2-019",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-019_p001_preview.jpg",
+        "image": "images/R2-019_p001_detail.jpg",
+        "width": 3096,
+        "height": 5586,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-020",
+    "blindCode": "R2-020",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-020_p001_preview.jpg",
+        "image": "images/R2-020_p001_detail.jpg",
+        "width": 2855,
+        "height": 7234,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-021",
+    "blindCode": "R2-021",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-021_p001_preview.jpg",
+        "image": "images/R2-021_p001_detail.jpg",
+        "width": 2140,
+        "height": 6896,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-022",
+    "blindCode": "R2-022",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-022_p001_preview.jpg",
+        "image": "images/R2-022_p001_detail.jpg",
+        "width": 1960,
+        "height": 4509,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-023",
+    "blindCode": "R2-023",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-023_p001_preview.jpg",
+        "image": "images/R2-023_p001_detail.jpg",
+        "width": 23521,
+        "height": 867,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-023_p001_segment01.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.8967730963819566,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-023_p001_segment02.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.8176948259002593,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-023_p001_segment03.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.7268398452446749,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-023_p001_segment04.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.6359848645890906,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-023_p001_segment05.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.5451298839335063,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-023_p001_segment06.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.45427490327792186,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-023_p001_segment07.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.36341992262233747,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-023_p001_segment08.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.2725649419667531,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节9（自右向左）",
+            "image": "images/R2-023_p001_segment09.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.18170996131116873,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节10（自右向左）",
+            "image": "images/R2-023_p001_segment10.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.09085498065558437,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节11（自右向左）",
+            "image": "images/R2-023_p001_segment11.jpg",
+            "width": 2428,
+            "height": 867,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.10322690361804344,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-024",
+    "blindCode": "R2-024",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-024_p001_preview.jpg",
+        "image": "images/R2-024_p001_detail.jpg",
+        "width": 3175,
+        "height": 4665,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-024_p002_preview.jpg",
+        "image": "images/R2-024_p002_detail.jpg",
+        "width": 3175,
+        "height": 4665,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-024_p003_preview.jpg",
+        "image": "images/R2-024_p003_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-024_p004_preview.jpg",
+        "image": "images/R2-024_p004_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-024_p005_preview.jpg",
+        "image": "images/R2-024_p005_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-024_p006_preview.jpg",
+        "image": "images/R2-024_p006_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-024_p007_preview.jpg",
+        "image": "images/R2-024_p007_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-024_p008_preview.jpg",
+        "image": "images/R2-024_p008_detail.jpg",
+        "width": 3197,
+        "height": 4632,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-025",
+    "blindCode": "R2-025",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-025_p001_preview.jpg",
+        "image": "images/R2-025_p001_detail.jpg",
+        "width": 5989,
+        "height": 9228,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-026",
+    "blindCode": "R2-026",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-026_p001_preview.jpg",
+        "image": "images/R2-026_p001_detail.jpg",
+        "width": 2350,
+        "height": 5055,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-027",
+    "blindCode": "R2-027",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-027_p001_preview.jpg",
+        "image": "images/R2-027_p001_detail.jpg",
+        "width": 2044,
+        "height": 4530,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-028",
+    "blindCode": "R2-028",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-028_p001_preview.jpg",
+        "image": "images/R2-028_p001_detail.jpg",
+        "width": 3715,
+        "height": 11872,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-029",
+    "blindCode": "R2-029",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-029_p001_preview.jpg",
+        "image": "images/R2-029_p001_detail.jpg",
+        "width": 30803,
+        "height": 1213,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-029_p001_segment01.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.8897509982793884,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-029_p001_segment02.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.8730318475473168,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-029_p001_segment03.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.7760283089309483,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-029_p001_segment04.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.6790247703145798,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-029_p001_segment05.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.5820212316982112,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-029_p001_segment06.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.48501769308184267,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-029_p001_segment07.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.38801415446547416,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-029_p001_segment08.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.2910106158491056,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节9（自右向左）",
+            "image": "images/R2-029_p001_segment09.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.19400707723273708,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节10（自右向左）",
+            "image": "images/R2-029_p001_segment10.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.09700353861636854,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节11（自右向左）",
+            "image": "images/R2-029_p001_segment11.jpg",
+            "width": 3396,
+            "height": 1213,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.11024900172061163,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-030",
+    "blindCode": "R2-030",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-030_p001_preview.jpg",
+        "image": "images/R2-030_p001_detail.jpg",
+        "width": 2597,
+        "height": 6351,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-031",
+    "blindCode": "R2-031",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-031_p001_preview.jpg",
+        "image": "images/R2-031_p001_detail.jpg",
+        "width": 8407,
+        "height": 1276,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-032",
+    "blindCode": "R2-032",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-032_p001_preview.jpg",
+        "image": "images/R2-032_p001_detail.jpg",
+        "width": 2400,
+        "height": 1120,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-033",
+    "blindCode": "R2-033",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-033_p001_preview.jpg",
+        "image": "images/R2-033_p001_detail.jpg",
+        "width": 2958,
+        "height": 5746,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-034",
+    "blindCode": "R2-034",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-034_p001_preview.jpg",
+        "image": "images/R2-034_p001_detail.jpg",
+        "width": 5915,
+        "height": 12920,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-035",
+    "blindCode": "R2-035",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-035_p001_preview.jpg",
+        "image": "images/R2-035_p001_detail.jpg",
+        "width": 19064,
+        "height": 2071,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-035_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.6958140998741082,
+              "y": 0,
+              "w": 0.30418590012589175,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-035_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.5353545950482586,
+              "y": 0,
+              "w": 0.30418590012589175,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-035_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.2676772975241293,
+              "y": 0,
+              "w": 0.30418590012589175,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-035_p001_segment04.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.30418590012589175,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-036",
+    "blindCode": "R2-036",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-036_p001_preview.jpg",
+        "image": "images/R2-036_p001_detail.jpg",
+        "width": 17508,
+        "height": 2399,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-036_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.616346812885538,
+              "y": 0,
+              "w": 0.38365318711446195,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-036_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.3376170893305917,
+              "y": 0,
+              "w": 0.38365318711446195,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-036_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.38365318711446195,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-037",
+    "blindCode": "R2-037",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-037_p001_preview.jpg",
+        "image": "images/R2-037_p001_detail.jpg",
+        "width": 28031,
+        "height": 1193,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-037_p001_segment01.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.8808462059862295,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-037_p001_segment02.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.8387856301951411,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-037_p001_segment03.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.7339374264207484,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-037_p001_segment04.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.6290892226463558,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-037_p001_segment05.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.5242410188719632,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-037_p001_segment06.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.41939281509757054,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-037_p001_segment07.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.3145446113231779,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-037_p001_segment08.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.20969640754878527,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节9（自右向左）",
+            "image": "images/R2-037_p001_segment09.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.10484820377439263,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节10（自右向左）",
+            "image": "images/R2-037_p001_segment10.jpg",
+            "width": 3340,
+            "height": 1193,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.11915379401377046,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-038",
+    "blindCode": "R2-038",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-038_p001_preview.jpg",
+        "image": "images/R2-038_p001_detail.jpg",
+        "width": 1971,
+        "height": 4271,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-039",
+    "blindCode": "R2-039",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-039_p001_preview.jpg",
+        "image": "images/R2-039_p001_detail.jpg",
+        "width": 35685,
+        "height": 4429,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-039_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.6524870393722852,
+              "y": 0,
+              "w": 0.34751296062771475,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-039_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.6116295362197002,
+              "y": 0,
+              "w": 0.34751296062771475,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-039_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.3058147681098501,
+              "y": 0,
+              "w": 0.34751296062771475,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-039_p001_segment04.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.34751296062771475,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-040",
+    "blindCode": "R2-040",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-040_p001_preview.jpg",
+        "image": "images/R2-040_p001_detail.jpg",
+        "width": 3727,
+        "height": 6500,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-041",
+    "blindCode": "R2-041",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-041_p001_preview.jpg",
+        "image": "images/R2-041_p001_detail.jpg",
+        "width": 1734,
+        "height": 3200,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-042",
+    "blindCode": "R2-042",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-042_p001_preview.jpg",
+        "image": "images/R2-042_p001_detail.jpg",
+        "width": 1858,
+        "height": 6386,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-043",
+    "blindCode": "R2-043",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-043_p001_preview.jpg",
+        "image": "images/R2-043_p001_detail.jpg",
+        "width": 1000,
+        "height": 2448,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-044",
+    "blindCode": "R2-044",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-044_p001_preview.jpg",
+        "image": "images/R2-044_p001_detail.jpg",
+        "width": 23347,
+        "height": 1192,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-044_p001_segment01.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.8570265987064719,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-044_p001_segment02.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.7547864822032809,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-044_p001_segment03.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.6289887351694008,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-044_p001_segment04.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.5031909881355207,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-044_p001_segment05.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.37739324110164046,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-044_p001_segment06.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.25159549406776033,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-044_p001_segment07.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.12579774703388016,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-044_p001_segment08.jpg",
+            "width": 3338,
+            "height": 1192,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.14297340129352806,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-045",
+    "blindCode": "R2-045",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-045_p001_preview.jpg",
+        "image": "images/R2-045_p001_detail.jpg",
+        "width": 3330,
+        "height": 4628,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-045_p002_preview.jpg",
+        "image": "images/R2-045_p002_detail.jpg",
+        "width": 3346,
+        "height": 4660,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-045_p003_preview.jpg",
+        "image": "images/R2-045_p003_detail.jpg",
+        "width": 3338,
+        "height": 4644,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-045_p004_preview.jpg",
+        "image": "images/R2-045_p004_detail.jpg",
+        "width": 3319,
+        "height": 4636,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-045_p005_preview.jpg",
+        "image": "images/R2-045_p005_detail.jpg",
+        "width": 3369,
+        "height": 4724,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-045_p006_preview.jpg",
+        "image": "images/R2-045_p006_detail.jpg",
+        "width": 3373,
+        "height": 4704,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-045_p007_preview.jpg",
+        "image": "images/R2-045_p007_detail.jpg",
+        "width": 2095,
+        "height": 2925,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-046",
+    "blindCode": "R2-046",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-046_p001_preview.jpg",
+        "image": "images/R2-046_p001_detail.jpg",
+        "width": 3199,
+        "height": 7124,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-047",
+    "blindCode": "R2-047",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-047_p001_preview.jpg",
+        "image": "images/R2-047_p001_detail.jpg",
+        "width": 52372,
+        "height": 2519,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-047_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.8653288016497365,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-047_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.8296226991522188,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-047_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.7111051707019018,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-047_p001_segment04.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.5925876422515848,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-047_p001_segment05.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.47407011380126785,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-047_p001_segment06.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.3555525853509509,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-047_p001_segment07.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.23703505690063392,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-047_p001_segment08.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.11851752845031696,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节9（自右向左）",
+            "image": "images/R2-047_p001_segment09.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.1346711983502635,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-048",
+    "blindCode": "R2-048",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-048_p001_preview.jpg",
+        "image": "images/R2-048_p001_detail.jpg",
+        "width": 2175,
+        "height": 6033,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-049",
+    "blindCode": "R2-049",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-049_p001_preview.jpg",
+        "image": "images/R2-049_p001_detail.jpg",
+        "width": 1640,
+        "height": 1486,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-050",
+    "blindCode": "R2-050",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-050_p001_preview.jpg",
+        "image": "images/R2-050_p001_detail.jpg",
+        "width": 2720,
+        "height": 2065,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-050_p002_preview.jpg",
+        "image": "images/R2-050_p002_detail.jpg",
+        "width": 2677,
+        "height": 2032,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-050_p003_preview.jpg",
+        "image": "images/R2-050_p003_detail.jpg",
+        "width": 2796,
+        "height": 2123,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-050_p004_preview.jpg",
+        "image": "images/R2-050_p004_detail.jpg",
+        "width": 2737,
+        "height": 2078,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-050_p005_preview.jpg",
+        "image": "images/R2-050_p005_detail.jpg",
+        "width": 2912,
+        "height": 2211,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-050_p006_preview.jpg",
+        "image": "images/R2-050_p006_detail.jpg",
+        "width": 2911,
+        "height": 2210,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-050_p007_preview.jpg",
+        "image": "images/R2-050_p007_detail.jpg",
+        "width": 2941,
+        "height": 2233,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-050_p008_preview.jpg",
+        "image": "images/R2-050_p008_detail.jpg",
+        "width": 2920,
+        "height": 2217,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-051",
+    "blindCode": "R2-051",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-051_p001_preview.jpg",
+        "image": "images/R2-051_p001_detail.jpg",
+        "width": 2595,
+        "height": 7061,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-052",
+    "blindCode": "R2-052",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-052_p001_preview.jpg",
+        "image": "images/R2-052_p001_detail.jpg",
+        "width": 1751,
+        "height": 3886,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-053",
+    "blindCode": "R2-053",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-053_p001_preview.jpg",
+        "image": "images/R2-053_p001_detail.jpg",
+        "width": 2048,
+        "height": 2981,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-054",
+    "blindCode": "R2-054",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-054_p001_preview.jpg",
+        "image": "images/R2-054_p001_detail.jpg",
+        "width": 17546,
+        "height": 2016,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-054_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.678274250541434,
+              "y": 0,
+              "w": 0.3217257494585661,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-054_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.5662829134845548,
+              "y": 0,
+              "w": 0.3217257494585661,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-054_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.2831414567422774,
+              "y": 0,
+              "w": 0.3217257494585661,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-054_p001_segment04.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.3217257494585661,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-055",
+    "blindCode": "R2-055",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-055_p001_preview.jpg",
+        "image": "images/R2-055_p001_detail.jpg",
+        "width": 1233,
+        "height": 3000,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-056",
+    "blindCode": "R2-056",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-056_p001_preview.jpg",
+        "image": "images/R2-056_p001_detail.jpg",
+        "width": 1275,
+        "height": 3424,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-057",
+    "blindCode": "R2-057",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-057_p001_preview.jpg",
+        "image": "images/R2-057_p001_detail.jpg",
+        "width": 3304,
+        "height": 6386,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-058",
+    "blindCode": "R2-058",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-058_p001_preview.jpg",
+        "image": "images/R2-058_p001_detail.jpg",
+        "width": 1700,
+        "height": 2859,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-058_p002_preview.jpg",
+        "image": "images/R2-058_p002_detail.jpg",
+        "width": 1675,
+        "height": 2847,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-058_p003_preview.jpg",
+        "image": "images/R2-058_p003_detail.jpg",
+        "width": 1678,
+        "height": 2844,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-058_p004_preview.jpg",
+        "image": "images/R2-058_p004_detail.jpg",
+        "width": 1667,
+        "height": 2843,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-058_p005_preview.jpg",
+        "image": "images/R2-058_p005_detail.jpg",
+        "width": 1672,
+        "height": 2844,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-058_p006_preview.jpg",
+        "image": "images/R2-058_p006_detail.jpg",
+        "width": 1671,
+        "height": 2847,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-058_p007_preview.jpg",
+        "image": "images/R2-058_p007_detail.jpg",
+        "width": 1674,
+        "height": 2848,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-058_p008_preview.jpg",
+        "image": "images/R2-058_p008_detail.jpg",
+        "width": 1667,
+        "height": 2843,
+        "segments": []
+      },
+      {
+        "label": "第9幅",
+        "preview": "images/R2-058_p009_preview.jpg",
+        "image": "images/R2-058_p009_detail.jpg",
+        "width": 1671,
+        "height": 2841,
+        "segments": []
+      },
+      {
+        "label": "第10幅",
+        "preview": "images/R2-058_p010_preview.jpg",
+        "image": "images/R2-058_p010_detail.jpg",
+        "width": 1671,
+        "height": 2840,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-059",
+    "blindCode": "R2-059",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-059_p001_preview.jpg",
+        "image": "images/R2-059_p001_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-059_p002_preview.jpg",
+        "image": "images/R2-059_p002_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-059_p003_preview.jpg",
+        "image": "images/R2-059_p003_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-059_p004_preview.jpg",
+        "image": "images/R2-059_p004_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-059_p005_preview.jpg",
+        "image": "images/R2-059_p005_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-059_p006_preview.jpg",
+        "image": "images/R2-059_p006_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-059_p007_preview.jpg",
+        "image": "images/R2-059_p007_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-059_p008_preview.jpg",
+        "image": "images/R2-059_p008_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第9幅",
+        "preview": "images/R2-059_p009_preview.jpg",
+        "image": "images/R2-059_p009_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第10幅",
+        "preview": "images/R2-059_p010_preview.jpg",
+        "image": "images/R2-059_p010_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第11幅",
+        "preview": "images/R2-059_p011_preview.jpg",
+        "image": "images/R2-059_p011_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      },
+      {
+        "label": "第12幅",
+        "preview": "images/R2-059_p012_preview.jpg",
+        "image": "images/R2-059_p012_detail.jpg",
+        "width": 4279,
+        "height": 6000,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-060",
+    "blindCode": "R2-060",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-060_p001_preview.jpg",
+        "image": "images/R2-060_p001_detail.jpg",
+        "width": 3030,
+        "height": 8415,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-061",
+    "blindCode": "R2-061",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-061_p001_preview.jpg",
+        "image": "images/R2-061_p001_detail.jpg",
+        "width": 1483,
+        "height": 4553,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-062",
+    "blindCode": "R2-062",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-062_p001_preview.jpg",
+        "image": "images/R2-062_p001_detail.jpg",
+        "width": 1080,
+        "height": 2665,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-063",
+    "blindCode": "R2-063",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-063_p001_preview.jpg",
+        "image": "images/R2-063_p001_detail.jpg",
+        "width": 8044,
+        "height": 21948,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-064",
+    "blindCode": "R2-064",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-064_p001_preview.jpg",
+        "image": "images/R2-064_p001_detail.jpg",
+        "width": 3526,
+        "height": 6620,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-065",
+    "blindCode": "R2-065",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-065_p001_preview.jpg",
+        "image": "images/R2-065_p001_detail.jpg",
+        "width": 42092,
+        "height": 2365,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-065_p001_segment01.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.8426779435522189,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-065_p001_segment02.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.8306091418796921,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-065_p001_segment03.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.6921742848997434,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-065_p001_segment04.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.5537394279197947,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-065_p001_segment05.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.4153045709398461,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-065_p001_segment06.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.27686971395989735,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-065_p001_segment07.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.13843485697994867,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-065_p001_segment08.jpg",
+            "width": 4099,
+            "height": 1464,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.15732205644778105,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-066",
+    "blindCode": "R2-066",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-066_p001_preview.jpg",
+        "image": "images/R2-066_p001_detail.jpg",
+        "width": 6004,
+        "height": 8074,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-067",
+    "blindCode": "R2-067",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-067_p001_preview.jpg",
+        "image": "images/R2-067_p001_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-067_p002_preview.jpg",
+        "image": "images/R2-067_p002_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-067_p003_preview.jpg",
+        "image": "images/R2-067_p003_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-067_p004_preview.jpg",
+        "image": "images/R2-067_p004_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-067_p005_preview.jpg",
+        "image": "images/R2-067_p005_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-067_p006_preview.jpg",
+        "image": "images/R2-067_p006_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-067_p007_preview.jpg",
+        "image": "images/R2-067_p007_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-067_p008_preview.jpg",
+        "image": "images/R2-067_p008_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第9幅",
+        "preview": "images/R2-067_p009_preview.jpg",
+        "image": "images/R2-067_p009_detail.jpg",
+        "width": 1912,
+        "height": 2406,
+        "segments": []
+      },
+      {
+        "label": "第10幅",
+        "preview": "images/R2-067_p010_preview.jpg",
+        "image": "images/R2-067_p010_detail.jpg",
+        "width": 1791,
+        "height": 2359,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-068",
+    "blindCode": "R2-068",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-068_p001_preview.jpg",
+        "image": "images/R2-068_p001_detail.jpg",
+        "width": 2448,
+        "height": 4530,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-069",
+    "blindCode": "R2-069",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-069_p001_preview.jpg",
+        "image": "images/R2-069_p001_detail.jpg",
+        "width": 2285,
+        "height": 1050,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-070",
+    "blindCode": "R2-070",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-070_p001_preview.jpg",
+        "image": "images/R2-070_p001_detail.jpg",
+        "width": 16357,
+        "height": 610,
+        "segments": [
+          {
+            "label": "细节1（自右向左）",
+            "image": "images/R2-070_p001_segment01.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.8955798740600355,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节2（自右向左）",
+            "image": "images/R2-070_p001_segment02.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.826985388518677,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节3（自右向左）",
+            "image": "images/R2-070_p001_segment03.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.7350981231277129,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节4（自右向左）",
+            "image": "images/R2-070_p001_segment04.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.6432108577367488,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节5（自右向左）",
+            "image": "images/R2-070_p001_segment05.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.5513235923457847,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节6（自右向左）",
+            "image": "images/R2-070_p001_segment06.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.45943632695482056,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节7（自右向左）",
+            "image": "images/R2-070_p001_segment07.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.36754906156385647,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节8（自右向左）",
+            "image": "images/R2-070_p001_segment08.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.2756617961728923,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节9（自右向左）",
+            "image": "images/R2-070_p001_segment09.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.18377453078192824,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节10（自右向左）",
+            "image": "images/R2-070_p001_segment10.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.09188726539096412,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          },
+          {
+            "label": "细节11（自右向左）",
+            "image": "images/R2-070_p001_segment11.jpg",
+            "width": 1708,
+            "height": 610,
+            "sourceRect": {
+              "x": 0.0,
+              "y": 0,
+              "w": 0.10442012593996454,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R2-071",
+    "blindCode": "R2-071",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-071_p001_preview.jpg",
+        "image": "images/R2-071_p001_detail.jpg",
+        "width": 1420,
+        "height": 3958,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-072",
+    "blindCode": "R2-072",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-072_p001_preview.jpg",
+        "image": "images/R2-072_p001_detail.jpg",
+        "width": 3481,
+        "height": 7367,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-073",
+    "blindCode": "R2-073",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-073_p001_preview.jpg",
+        "image": "images/R2-073_p001_detail.jpg",
+        "width": 8115,
+        "height": 19859,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-074",
+    "blindCode": "R2-074",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-074_p001_preview.jpg",
+        "image": "images/R2-074_p001_detail.jpg",
+        "width": 897,
+        "height": 1471,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-074_p002_preview.jpg",
+        "image": "images/R2-074_p002_detail.jpg",
+        "width": 897,
+        "height": 1445,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-074_p003_preview.jpg",
+        "image": "images/R2-074_p003_detail.jpg",
+        "width": 897,
+        "height": 1466,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-074_p004_preview.jpg",
+        "image": "images/R2-074_p004_detail.jpg",
+        "width": 897,
+        "height": 1462,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-074_p005_preview.jpg",
+        "image": "images/R2-074_p005_detail.jpg",
+        "width": 897,
+        "height": 1436,
+        "segments": []
+      },
+      {
+        "label": "第6幅",
+        "preview": "images/R2-074_p006_preview.jpg",
+        "image": "images/R2-074_p006_detail.jpg",
+        "width": 897,
+        "height": 1460,
+        "segments": []
+      },
+      {
+        "label": "第7幅",
+        "preview": "images/R2-074_p007_preview.jpg",
+        "image": "images/R2-074_p007_detail.jpg",
+        "width": 897,
+        "height": 1472,
+        "segments": []
+      },
+      {
+        "label": "第8幅",
+        "preview": "images/R2-074_p008_preview.jpg",
+        "image": "images/R2-074_p008_detail.jpg",
+        "width": 897,
+        "height": 1462,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-075",
+    "blindCode": "R2-075",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-075_p001_preview.jpg",
+        "image": "images/R2-075_p001_detail.jpg",
+        "width": 3040,
+        "height": 6500,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-076",
+    "blindCode": "R2-076",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-076_p001_preview.jpg",
+        "image": "images/R2-076_p001_detail.jpg",
+        "width": 5652,
+        "height": 2399,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-077",
+    "blindCode": "R2-077",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-077_p001_preview.jpg",
+        "image": "images/R2-077_p001_detail.jpg",
+        "width": 2014,
+        "height": 7110,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-078",
+    "blindCode": "R2-078",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-078_p001_preview.jpg",
+        "image": "images/R2-078_p001_detail.jpg",
+        "width": 2074,
+        "height": 7373,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-079",
+    "blindCode": "R2-079",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-079_p001_preview.jpg",
+        "image": "images/R2-079_p001_detail.jpg",
+        "width": 1129,
+        "height": 1405,
+        "segments": []
+      },
+      {
+        "label": "第2幅",
+        "preview": "images/R2-079_p002_preview.jpg",
+        "image": "images/R2-079_p002_detail.jpg",
+        "width": 1163,
+        "height": 1428,
+        "segments": []
+      },
+      {
+        "label": "第3幅",
+        "preview": "images/R2-079_p003_preview.jpg",
+        "image": "images/R2-079_p003_detail.jpg",
+        "width": 1159,
+        "height": 1416,
+        "segments": []
+      },
+      {
+        "label": "第4幅",
+        "preview": "images/R2-079_p004_preview.jpg",
+        "image": "images/R2-079_p004_detail.jpg",
+        "width": 1164,
+        "height": 1433,
+        "segments": []
+      },
+      {
+        "label": "第5幅",
+        "preview": "images/R2-079_p005_preview.jpg",
+        "image": "images/R2-079_p005_detail.jpg",
+        "width": 1179,
+        "height": 1407,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-080",
+    "blindCode": "R2-080",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-080_p001_preview.jpg",
+        "image": "images/R2-080_p001_detail.jpg",
+        "width": 3221,
+        "height": 7342,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-081",
+    "blindCode": "R2-081",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-081_p001_preview.jpg",
+        "image": "images/R2-081_p001_detail.jpg",
+        "width": 1768,
+        "height": 7431,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-082",
+    "blindCode": "R2-082",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-082_p001_preview.jpg",
+        "image": "images/R2-082_p001_detail.jpg",
+        "width": 1150,
+        "height": 2779,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-083",
+    "blindCode": "R2-083",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-083_p001_preview.jpg",
+        "image": "images/R2-083_p001_detail.jpg",
+        "width": 1525,
+        "height": 5746,
+        "segments": []
+      }
+    ]
+  },
+  {
+    "id": "R2-084",
+    "blindCode": "R2-084",
+    "pages": [
+      {
+        "label": "第1幅",
+        "preview": "images/R2-084_p001_preview.jpg",
+        "image": "images/R2-084_p001_detail.jpg",
+        "width": 1989,
+        "height": 4908,
+        "segments": []
+      }
+    ]
+  }
+]
