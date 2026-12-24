@@ -56,3 +56,10 @@
   .image-panel-spacer.is-active{display:block}
 }
 
+
+/* 设色格调：与设色类型独立填写。 */
+.field-hint,.field-guide p{font-size:12px;line-height:1.7;color:#665c50}
+.field-hint{margin:0 0 8px}
+.field-guide{margin:0 0 10px;font-size:12px}
+.field-guide summary{cursor:pointer;color:#665c50}
+.field-guide p{margin:6px 0 0}
