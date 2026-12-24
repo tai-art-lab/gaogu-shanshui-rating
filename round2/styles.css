@@ -2,3 +2,5 @@
 
 
 .quality-note{font-size:11px;line-height:1.6;color:#795d34;margin:7px 2px}
+
+@media(orientation:landscape) and (min-width:640px) and (max-width:1050px){.columns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.viewer{height:calc(100dvh - 100px);min-height:180px}.image-panel{top:8px}.card{padding:12px}.score-buttons{gap:3px}.choice-buttons{gap:4px}.viewer-tools{gap:3px}.viewer-tools button{padding:3px 6px}}
