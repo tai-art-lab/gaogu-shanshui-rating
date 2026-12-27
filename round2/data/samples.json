@@ -445,7 +445,7 @@
             "width": 2428,
             "height": 867,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.10322690361804344,
               "h": 1
@@ -718,7 +718,7 @@
             "width": 3396,
             "height": 1213,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.11024900172061163,
               "h": 1
@@ -851,7 +851,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.30418590012589175,
               "h": 1
@@ -902,7 +902,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.38365318711446195,
               "h": 1
@@ -1037,7 +1037,7 @@
             "width": 3340,
             "height": 1193,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.11915379401377046,
               "h": 1
@@ -1114,7 +1114,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.34751296062771475,
               "h": 1
@@ -1281,7 +1281,7 @@
             "width": 3338,
             "height": 1192,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.14297340129352806,
               "h": 1
@@ -1480,7 +1480,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.1346711983502635,
               "h": 1
@@ -1603,16 +1603,23 @@
     ]
   },
   {
-    "id": "R2-052",
+    "id": "R2-052-v2",
     "blindCode": "R2-052",
+    "previousIds": [
+      "R2-052"
+    ],
+    "revisionLabel": "本轮补录",
+    "imageVersion": "r2-052-v2-CMA195946",
+    "preidentified": true,
     "pages": [
       {
         "label": "第1幅",
-        "preview": "images/R2-052_p001_preview.jpg",
-        "image": "images/R2-052_p001_detail.jpg",
-        "width": 1751,
-        "height": 3886,
-        "segments": []
+        "preview": "images/R2-052v2_p001_preview.jpg",
+        "image": "images/R2-052v2_p001_detail.jpg",
+        "width": 12400,
+        "height": 3370,
+        "segments": [],
+        "qualityNote": "本件已更换图像，使用独立评分记录；请按当前画面评议。"
       }
     ]
   },
@@ -1683,7 +1690,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.3217257494585661,
               "h": 1
@@ -2094,7 +2101,7 @@
             "width": 4099,
             "height": 1464,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.15732205644778105,
               "h": 1
@@ -2369,7 +2376,7 @@
             "width": 1708,
             "height": 610,
             "sourceRect": {
-              "x": 0.0,
+              "x": 0,
               "y": 0,
               "w": 0.10442012593996454,
               "h": 1
